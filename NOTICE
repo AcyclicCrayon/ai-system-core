@@ -1,0 +1,26 @@
+AI System - core rules and gates
+Copyright 2026 the author
+
+The author publishes this anonymously and holds the copyright.
+"AI System" is a working title. The system has not been named.
+
+LICENSING
+
+  Source code and data under gates/ (*.py, *.json) are licensed under the
+  Apache License, Version 2.0. See LICENSE.
+
+  Documentation (*.md) is licensed under the Creative Commons
+  Attribution 4.0 International Public License. See LICENSE-docs.txt.
+
+  Attribute as: AI System contributors
+
+HOW THIS RELEASE WAS MADE
+
+  Every document and script here was written for this release, from
+  the author's private working system. Nothing was copied across with
+  names removed. The private system itself is not included.
+
+NOT AFFILIATED
+
+  This project uses Claude, a model made by Anthropic. It is not
+  affiliated with, sponsored by, or endorsed by Anthropic.

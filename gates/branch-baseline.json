@@ -1,0 +1,52 @@
+{
+ "accepted": {
+  "5e830f2691e9": {
+   "where": "branch_probe.py:103 tracer() [if] if fn not in cache:",
+   "reason": "the line tracer's own callbacks; a tracer does not trace itself"
+  },
+  "d61698c6b8fa": {
+   "where": "branch_probe.py:106 tracer() [if] if real not in targets:",
+   "reason": "the line tracer's own callbacks; a tracer does not trace itself"
+  },
+  "283c09c57e12": {
+   "where": "branch_probe.py:110 local() [if] if ev == \"line\":",
+   "reason": "the line tracer's own callbacks; a tracer does not trace itself"
+  },
+  "d858b4bf0ef7": {
+   "where": "branch_probe.py:240 <module>() [if] if __name__ == \"__main__\":",
+   "reason": "__main__ guard; scripts are tested by calling main() in-process"
+  },
+  "602b5bccbdf5": {
+   "where": "release_gate.py:423 can_symlink() [except] except (OSError, NotImplementedError):",
+   "reason": "reached only where symlinks cannot be created (Windows without that right); the checks it guards run elsewhere"
+  },
+  "f39946490b84": {
+   "where": "release_gate.py:532 selftest() [else] if can_symlink():",
+   "reason": "reached only where symlinks cannot be created (Windows without that right); the checks it guards run elsewhere"
+  },
+  "637b7fb2b88b": {
+   "where": "release_gate.py:617 <module>() [if] if __name__ == \"__main__\":",
+   "reason": "__main__ guard; scripts are tested by calling main() in-process"
+  },
+  "2ce8d9770974": {
+   "where": "save_point.py:215 <module>() [if] if __name__ == \"__main__\":",
+   "reason": "__main__ guard; scripts are tested by calling main() in-process"
+  },
+  "2c21c2055004": {
+   "where": "release_gate.py:534 selftest() [if] if os.name == \"nt\":                      # junctions need no special r",
+   "reason": "Windows-only junction case; reached only on Windows, where it runs"
+  },
+  "7cc4ccce2ee3": {
+   "where": "release_gate.py:155 manifest() [if] if os.path.islink(hit) and not os.path.exists(hit) and not hidden(rel)",
+   "reason": "needs a symlink; not reachable where symlinks cannot be created (Windows without that right); covered on Linux"
+  },
+  "9d23277992bb": {
+   "where": "release_gate.py:257 read_all() [except] except OSError:",
+   "reason": "needs a symlink; not reachable where symlinks cannot be created (Windows without that right); covered on Linux"
+  },
+  "a57df5ef756e": {
+   "where": "release_gate.py:520 selftest() [if] if can_symlink():",
+   "reason": "needs a symlink; not reachable where symlinks cannot be created (Windows without that right); covered on Linux"
+  }
+ }
+}
